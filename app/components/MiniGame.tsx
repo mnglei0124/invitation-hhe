@@ -16,10 +16,12 @@ export default function MiniGame({ onComplete }: MiniGameProps) {
   const [hearts, setHearts] = useState<Heart[]>([]);
   const [collected, setCollected] = useState(0);
   const [showMessage, setShowMessage] = useState(false);
+  const [mounted, setMounted] = useState(false);
   const goal = 5;
 
   useEffect(() => {
-    // Generate initial hearts
+    setMounted(true);
+    // Generate initial hearts only on client-side
     const initialHearts: Heart[] = Array.from({ length: 8 }, (_, i) => ({
       id: i,
       x: Math.random() * 80 + 10,
