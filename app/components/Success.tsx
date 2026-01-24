@@ -34,7 +34,7 @@ export default function Success() {
               📅
             </div>
             <p className="text-2xl md:text-3xl font-bold text-[#FF1493]">
-              January 16, 2026
+              February 1, 2026
             </p>
           </div>
 
